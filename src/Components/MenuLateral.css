@@ -1,0 +1,21 @@
+.menu-lateral {
+    width: 200px;
+    min-height: 290px;
+    background-color: rgb(224, 148, 61);
+    padding: 18px;
+}
+
+.menu-lateral h2 {
+    color:black;
+    font-size: 18px;
+}
+
+.menu-lateral a {
+    text-decoration: wavy;
+    color: black;
+    font-size: 18px;
+}
+
+.menu-lateral a:hover {
+    color:  rgb(224, 148, 61);
+}

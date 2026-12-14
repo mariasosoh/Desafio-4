@@ -1,0 +1,15 @@
+.layout {
+  display: flex;
+  background-color:rgb(241, 183, 75);
+}
+
+.conteudo {
+  flex: 1;
+  padding: 20px;
+}
+
+.indicadores {
+  display: flex;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
